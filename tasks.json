@@ -1,0 +1,26 @@
+[
+  {
+    "nama_tugas": "ulangan",
+    "mata_pelajaran": "seni budaya",
+    "pemberi_tugas": "bu whita",
+    "deadline": "2026-01-28 07:30"
+  },
+  {
+    "nama_tugas": "praktek gamelan",
+    "mata_pelajaran": "bahasa jawa",
+    "pemberi_tugas": "bu yuni",
+    "deadline": "2026-01-28 12:30"
+  },
+  {
+    "nama_tugas": "lks",
+    "mata_pelajaran": "matematika",
+    "pemberi_tugas": "pak kus",
+    "deadline": "2026-01-29 12:00"
+  },
+  {
+    "nama_tugas": "ulangan",
+    "mata_pelajaran": "ekonomi",
+    "pemberi_tugas": "bu ratri",
+    "deadline": "2026-01-29 11:00"
+  }
+]
